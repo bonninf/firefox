@@ -51,7 +51,7 @@ class Browsers private constructor(
         FIREFOX_LITE("org.mozilla.rocket"),
 
         FIREFOX_NIGHTLY("org.mozilla.fenix"),
-        FENIX_DEBUG("org.mozilla.fenix.debug"),
+        FENIX_DEBUG("org.mozilla.fenix"),
 
         FIREFOX_FOCUS_DEBUG("org.mozilla.focus.debug"),
         FIREFOX_FOCUS_NIGHTLY("org.mozilla.focus.nightly"),

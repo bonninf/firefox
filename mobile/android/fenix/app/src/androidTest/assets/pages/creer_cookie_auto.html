@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>Cookie automatique</title>
+    <script>
+      // Crée le cookie dès le chargement de la page
+      window.onload = function() {
+        // Remplace "nom", "valeur" et éventuellement "domain=exemple.com" selon ton besoin
+        document.cookie = "nom=valeur; path=/";
+        document.getElementById("etat").textContent = "Cookie créé : " + document.cookie;
+      };
+    </script>
+  </head>
+  <body>
+    <h1>Cookie créé automatiquement</h1>
+    <p id="etat">Création du cookie en cours...</p>
+  </body>
+</html> 

@@ -219,6 +219,9 @@ open class FenixApplication : LocaleAwareApplication(), Provider {
             components.strictMode.resetAfter(StrictMode.allowThreadDiskReads()) {
                 components.core.engine.warmUp()
             }
+            
+            // Log du user-agent après l'initialisation de l'engine
+            logger.info("User-Agent: ${components.core.engine.settings.userAgentString}")
 
             initializeGlean()
 
