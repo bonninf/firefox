@@ -100,7 +100,7 @@ def convert_channel_to_id(product, channel):
             "release": "org.mozilla.firefox",
             "beta": "org.mozilla.firefox_beta",
             "nightly": "org.mozilla.fenix",
-            "debug": "org.mozilla.fenix.debug",
+            "debug": "org.mozilla.fenix",
         }
         return mapping[channel]
     elif product == PROD_GVE:

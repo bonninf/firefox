@@ -149,14 +149,14 @@ class Analytics(
     val metrics: MetricController by lazyMonitored {
         MetricController.create(
             listOf(
-                GleanMetricsService(context),
+                FirebaseMetricsService(context),
                 AdjustMetricsService(
                     application = context as Application,
                     storage = metricsStorage,
                     crashReporter = crashReporter,
                 ),
                 InstallReferrerMetricsService(context),
-                GleanUsageReportingMetricsService(gleanProfileIdStore = GleanProfileIdPreferenceStore(context)),
+                // Remove usage reporting tied to Glean
             ),
             isDataTelemetryEnabled = { context.settings().isTelemetryEnabled },
             isMarketingDataTelemetryEnabled = {
